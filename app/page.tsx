@@ -2,29 +2,31 @@
 import Link from "next/link";
 
 
-export default function Sensores() {
+export default function Inicio() {
   return (
     <main className="flex min-h-screen bg-gray-50">
 
-      <aside className="w-56 bg-green-900 text-white p-6 rounded-2xl">
+      <aside className="w-56 bg-green-900 text-white p-6 ">
         <h1 className="text-xl font-bold mb-10">
           🌿 VerdeScanner
         </h1>
 
         <nav className="space-y-4">
-          <p className="bg-green-900 p-3 rounded-lg hover:bg-green-800">
-            Início
-          </p>
+          <Link href="/"
+          className="block p-3 rounded-lg hover:bg-green-800">Início</Link>
 
           <Link href="/sensores"
           className="block p-3 rounded-lg hover:bg-green-800">Sensores</Link>
+
+           <Link href="/fisica"
+          className="block p-3 rounded-lg hover:bg-green-800">Física</Link>
          
         </nav>
       </aside>
 
       <section className="flex-1 p-8">
 
-        <section className="mt-12">
+        <section className="mt-6">
 
           <h2 className="text-4xl font-bold text-green-900 mb-2">
              Conheça o VerdeScanner
@@ -37,7 +39,6 @@ export default function Sensores() {
   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
 
     <div className="bg-white p-7 rounded-2xl border border-green-100 mb-8">
-      <div className="text-3xl mb-4">👥</div>
 
       <h3 className="text-xl font-bold text-green-900 mb-3">
         Sobre nós
@@ -56,7 +57,6 @@ export default function Sensores() {
     </div>
 
     <div className="bg-white p-7 rounded-2xl border border-green-100">
-      <div className="text-3xl mb-4">🌱</div>
 
       <h3 className="text-xl font-bold text-green-900 mb-3">
         Nosso projeto
@@ -88,31 +88,31 @@ export default function Sensores() {
 
         <div className="bg-green-100 p-6 rounded-xl mb-8">
           <h2 className="text-green-900 font-bold">
-            Monitoramento ambiental
+            Demonstração dos valores
           </h2>
           <p className="text-green-700">
-            Dados de demonstração
+            Dados da estufa
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
 
           <div className="bg-white p-6 rounded-xl shadow-sm">
-            <p className="text-gray-500">🌡️ Temperatura</p>
+            <p className="text-green-800">Temperatura</p>
             <h2 className="text-3xl font-bold text-green-900">
               26 °C
             </h2>
           </div>
 
           <div className="bg-white p-6 rounded-xl shadow-sm">
-            <p className="text-gray-500">🌱 Umidade do solo</p>
+            <p className="text-green-800">Umidade</p>
             <h2 className="text-3xl font-bold text-green-900">
               54%
             </h2>
           </div>
 
           <div className="bg-white p-6 rounded-xl shadow-sm">
-            <p className="text-gray-500">☀️ Luminosidade</p>
+            <p className="text-green-800">Luminosidade</p>
             <h2 className="text-3xl font-bold text-green-900">
               720 lx
             </h2>
