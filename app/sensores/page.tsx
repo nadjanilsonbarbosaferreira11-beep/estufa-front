@@ -56,17 +56,6 @@ export default function Sensores(){
               Essas informações auxiliam na avaliação das condições de luz necessárias para a fotossíntese e o desenvolvimento das plantas, contribuindo para um cultivo mais eficiente e sustentável.
           </p>
         </div>
-
-        <div className="bg-white p-6 rounded-xl shadow-sm">
-          <h2 className="font-bold text-green-900">
-            Módulo relé
-          </h2>
-          <p className="text-gray-500 mt-2">
-            O módulo relé é um componente eletrônico que funciona como um interruptor controlado eletricamente, permitindo ligar e desligar equipamentos de forma automatizada. No VerdeScanner, 
-            ele é utilizado para auxiliar no controle dos dispositivos da estufa, podendo acionar sistemas de irrigação, ventilação ou iluminação de acordo com as condições ambientais identificadas pelos sensores DHT11 e LDR. 
-            Sua utilização contribui para a automação do ambiente de cultivo, proporcionando maior eficiência, praticidade e economia de recursos.
-          </p>
-        </div>
       </div>  
   </div>
 
